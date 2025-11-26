@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="icon" href="./img/Musthaba3.jpg" />
+    <title>YouTube Vlogger Website</title>
+  </head>
+
+  <body>
+    <!-- ---------------- NAVBAR ---------------- -->
+    <nav>
+      <h1>Syed Musthaba</h1>
+
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#videos">Videos</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+      <div class="mobile-nav" id="mobileNav">
+        <ul>
+          <li><a href="#hero" onclick="toggleMenu()">Home</a></li>
+          <li><a href="#about" onclick="toggleMenu()">About</a></li>
+          <li><a href="#videos" onclick="toggleMenu()">Videos</a></li>
+          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- ---------------- HERO ---------------- -->
+    <section id="hero">
+      <!-- Floating Photos -->
+      <img src="./img/musthaba4.jpg" class="float-img img1" />
+
+      <div>
+        <img src="./img/musthaba_1.jpg" class="main-img" />
+        <h1>Welcome to My Vlog World</h1>
+        <p>Travel • Lifestyle • Tech • Daily Vlogs</p>
+      </div>
+      <div class="social-links">
+        <a
+          href="https://www.youtube.com/@SyedMusthaba09/videos"
+          target="_blank"
+        >
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+
+        <a
+          href="https://www.instagram.com/frx_.callme._setaan_"
+          target="_blank"
+        >
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="https://www.facebook.com/" target="_blank">
+          <i class="fa-brands fa-facebook"></i>
+        </a>
+
+        <!-- <a href="https://x.com/" target="_blank">
+          <i class="fa-brands fa-x-twitter"></i>
+        </a> -->
+      </div>
+    </section>
+
+    <!-- CHANNEL SECTION -->
+    <section id="channels">
+      <div class="channel-box">
+        <img src="./img/Musthaba2.jpg" />
+        <h3>Main Vlog Channel</h3>
+        <button>
+          <a
+            href="https://www.youtube.com/@SyedMusthaba09/videos"
+            target="_blank"
+            >Visit Channel</a
+          >
+        </button>
+      </div>
+      <div class="channel-box">
+        <img src="./img/WhatsApp Image 2025-11-14 at 20.23.53_9e4fc878.jpg" />
+        <h3>Gaming Channel</h3>
+
+        <button>
+          <a
+            href="https://www.youtube.com/@SyedMusthaba0904/videos"
+            target="_blank"
+            >Visit Channel</a
+          >
+        </button>
+      </div>
+
+      <div class="channel-box">
+        <img src="./img/WhatsApp Image 2025-11-14 at 17.19.37_29638bdf.jpg" />
+        <h3>Tech Review Channel</h3>
+        <button type="button">
+          <a href="https://www.youtube.com/@syedmusthaba2004" target="_blank"
+            >Visit Channel</a
+          >
+        </button>
+      </div>
+    </section>
+
+    <!-- ---------------- ABOUT ---------------- -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a YouTube vlogger sharing travel vlogs, lifestyle tips, and
+        technology reviews. My goal is to inspire and entertain my audience with
+        real stories and visual experiences.
+      </p>
+    </section>
+
+    <!-- ---------------- VIDEOS ---------------- -->
+    <section id="videos">
+      <h2>Latest Videos</h2>
+
+      <div class="video-grid">
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/SXH2kjKJe30?si=pzScdwsNcKXyCVbt"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/nq8v5grqOmc?si=BE8wHPlPG2sTDySX"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/qzS9jy9Elmk?si=J-RUc8zUosc0qjxZ"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </section>
+
+    <!-- Font Awesome (must add this in <head>) -->
+
+    <!-- ---------------- CONTACT ---------------- -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <form>
+        <input type="text" placeholder="Your Name" />
+        <input type="email" placeholder="Your Email" />
+        <textarea rows="5" placeholder="Message"></textarea>
+        <button class="cbtn">Send Message</button>
+      </form>
+    </section>
+
+    <!-- ---------------- FOOTER ---------------- -->
+    <footer>© 2025 VloggerName. All Rights Reserved.</footer>
+
+    <!-- ---------------- JAVASCRIPT Link---------------- -->
+    <script src="./script.js"></script>
+  </body>
+</html>
